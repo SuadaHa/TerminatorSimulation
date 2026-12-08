@@ -15,13 +15,13 @@ class Environment:
 
         self.obstacles = {
             (x, y) for x in range(20) for y in range(20)
-            if r.random() < 0.2 and (x, y) != self.exit
+            if r.random() < 0.28
         }
 
         for p in [
             (12, 14),
             (10, 14),  
-            (12, 6),   
+            (12, 8),   
             self.exit
 ]:
             self.obstacles.discard(p)
@@ -62,7 +62,7 @@ class Simulation:
 
         self.john = Agent("John", (12,14), 100, 150)
         self.t800 = Agent("T-800", (10,14), 150, 180)
-        self.t1000 = Agent("T-1000", (12,2), 120, 200)
+        self.t1000 = Agent("T-1000", (12,8), 120, 200)
 
         self.agents = [self.john, self.t800, self.t1000]
         self.steps = self.encounters = 0
