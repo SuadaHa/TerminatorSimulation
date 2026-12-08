@@ -15,14 +15,15 @@ class Environment:
 
         self.obstacles = {
             (x, y) for x in range(20) for y in range(20)
-            if r.random() < 0.19
+            if r.random() < 0.2 and (x, y) != self.exit
         }
 
-        for p in (
-            [(x, 14) for x in range(12, 20)] +
-            [(19, y) for y in range(10, 15)] +
-            [(12, 14), (10, 14), (12, 2), self.exit]
-        ):
+        for p in [
+            (12, 14),
+            (10, 14),  
+            (12, 6),   
+            self.exit
+]:
             self.obstacles.discard(p)
 
     def valid(self, p):
@@ -428,11 +429,11 @@ class TerminatorGUI:
 
         s = self.sim
         self.info.config(text=(
-            f"Step: {s.steps} | Result: {s.result} | {s.stage}\n"
-            f"John: {s.john.health} HP | Energy: {s.john.energy} | {s.john.objective}\n"
-            f"T-800: {s.t800.health} HP | Energy: {s.t800.energy} | {s.t800.objective}\n"
-            f"T-1000: {s.t1000.health} HP | Energy: {s.t1000.energy} | {s.t1000.objective}\n"
-            f"Damage: {s.t1000.damage} | Encounters: {s.encounters}"
+            f"Step: {s.steps} Result: {s.result} {s.stage}\n"
+            f"John: {s.john.health} HP  Energy: {s.john.energy}  {s.john.objective}\n"
+            f"T-800: {s.t800.health} HP  Energy: {s.t800.energy}  {s.t800.objective}\n"
+            f"T-1000: {s.t1000.health} HP  Energy: {s.t1000.energy}  {s.t1000.objective}\n"
+            f"Damage: {s.t1000.damage}  Encounters: {s.encounters}"
         ))
 
     def start(self):
