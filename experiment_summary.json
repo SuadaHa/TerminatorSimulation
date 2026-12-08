@@ -1,7 +1,0 @@
-{
-    "total_trials": 30,
-    "successful_escapes": 30,
-    "escape_rate": 1.0,
-    "average_steps": 16.0,
-    "average_encounters": 0.0
-}
