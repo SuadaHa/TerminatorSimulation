@@ -433,7 +433,7 @@ class TerminatorGUI:
             f"John:     {s.john.health}     HP  Energy: {s.john.energy}  {s.john.objective}\n"
             f"T-800:    {s.t800.health}     HP  Energy: {s.t800.energy}  {s.t800.objective}\n"
             f"T-1000:   {s.t1000.health}    HP  Energy: {s.t1000.energy} {s.t1000.objective}\n"
-            f"Damage:   {s.t1000.damage}  Encounters: {s.encounters}"
+            f"Damage:   {s.t1000.damage}    Encounters: {s.encounters}"
         ))
 
     def start(self):
