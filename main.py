@@ -291,7 +291,7 @@ class Simulation:
 # EXPERIMENT RUNNER
 class ExperimentRunner:
     @staticmethod
-    def run(trials=30, improved=True):
+    def run(trials=31, improved=True):
         results = []
 
         for seed in range(trials):
@@ -349,8 +349,8 @@ class ExperimentRunner:
 
     @staticmethod
     def compare():
-        basic = ExperimentRunner.run(30, False)
-        improved = ExperimentRunner.run(30, True)
+        basic = ExperimentRunner.run(31, False)
+        improved = ExperimentRunner.run(31, True)
 
         with open("comparison_results.json", "w") as f:
             json.dump({"basic": basic, "improved": improved}, f, indent=4)
@@ -466,7 +466,7 @@ class TerminatorGUI:
             basic, improved = ExperimentRunner.compare()
             messagebox.showinfo(
                 "Results",
-                f"30 TRIALS PER VERSION\n\n"
+                f"31 TRIALS PER VERSION\n\n"
                 f"BASIC AI\n"
                 f"Escapes: {basic['successful_escapes']}\n"
                 f"Escape rate: {basic['escape_rate']:.2f}%\n"
