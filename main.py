@@ -15,7 +15,7 @@ class Environment:
 
         self.obstacles = {
             (x, y) for x in range(20) for y in range(20)
-            if r.random() < 0.28
+            if r.random() < 0.25
         }
 
         for p in [

@@ -1,13 +1,13 @@
 {
     "version": "Improved AI",
     "total_trials": 30,
-    "successful_escapes": 17,
-    "escape_rate": 56.666666666666664,
-    "average_steps": 17.866666666666667,
-    "average_encounters": 1.6666666666666667,
-    "average_john_health": 63.333333333333336,
-    "average_failed_movements": 12.033333333333333,
-    "average_path_length": 10.766666666666667,
+    "successful_escapes": 16,
+    "escape_rate": 53.333333333333336,
+    "average_steps": 23.066666666666666,
+    "average_encounters": 1.6333333333333333,
+    "average_john_health": 60.0,
+    "average_failed_movements": 21.6,
+    "average_path_length": 9.733333333333333,
     "average_intervention_time": 0.0,
     "average_detection_time": 0.0
 }

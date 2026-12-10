@@ -1,13 +1,13 @@
 {
     "version": "Basic AI",
     "total_trials": 30,
-    "successful_escapes": 8,
-    "escape_rate": 26.666666666666668,
-    "average_steps": 85.36666666666666,
-    "average_encounters": 1.3666666666666667,
-    "average_john_health": 86.66666666666667,
-    "average_failed_movements": 5.0,
-    "average_path_length": 85.36666666666666,
+    "successful_escapes": 11,
+    "escape_rate": 36.666666666666664,
+    "average_steps": 76.1,
+    "average_encounters": 1.0333333333333334,
+    "average_john_health": 90.83333333333333,
+    "average_failed_movements": 0.0,
+    "average_path_length": 76.1,
     "average_intervention_time": null,
     "average_detection_time": 0.0
 }
